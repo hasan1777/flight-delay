@@ -1,0 +1,3 @@
+init,inertia (mean±std),inertia min,inertia max,iterations (mean±std),time s (mean±std)
+k-means++,215100 ± 4974,208948,223975,38.1 ± 26.9,0.060 ± 0.030
+random,214747 ± 4421,208948,220379,28.5 ± 9.5,0.045 ± 0.011

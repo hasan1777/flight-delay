@@ -1,0 +1,2 @@
+month,day,sched_dep_time,dep_delay,sched_arr_time,distance,hour,temp,dewp,humid,wind_speed,wind_gust,precip,pressure,visib,plane_age,seats,engines,carrier,origin,dest,plane_type
+2,9,1725,-7.0,2040,2446,17,28.94,5.0,35.5,25.31716,31.07106,0.0,1021.4,10.0,,,,AA,JFK,SAN,

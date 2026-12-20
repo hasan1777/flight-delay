@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,evaluated_on
+reg_linear,12.7128,17.4257,0.8427,5-fold CV (dev)
+reg_tree,13.0574,18.1294,0.8298,5-fold CV (dev)
+reg_adaboost,13.5502,18.5069,0.8226,5-fold CV (dev)

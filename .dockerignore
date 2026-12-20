@@ -1,0 +1,15 @@
+# the virtual environments are huge (the first build sent 1.4 GB because .venv was not ignored)
+.venv/
+.venv-1/
+venv/
+env/
+.git/
+.gitignore
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.ipynb
+report/
+docs/

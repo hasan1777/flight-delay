@@ -1,0 +1,4 @@
+model,Accuracy,Precision,Recall,F1,Specificity,ROC_AUC,evaluated_on
+clf_logreg,0.8976,0.8835,0.67,0.7621,0.9714,0.9072,test (final)
+clf_tree,0.8969,0.8826,0.6672,0.7599,0.9713,0.9079,test (final)
+clf_adaboost,0.8991,0.8846,0.676,0.7663,0.9714,0.9178,test (final)

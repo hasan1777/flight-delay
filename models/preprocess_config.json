@@ -1,0 +1,7 @@
+{
+  "missing": "median",
+  "winsorize": false,
+  "scale": true,
+  "encode": "onehot",
+  "class_weight_recommendation": null
+}

@@ -1,0 +1,32 @@
+﻿column,dtype,missing_raw,missing_%_raw,missing_%_dev,n_unique,min,max,role,possible_cause
+wind_gust,float64,256391,76.13,76.31,35,16.11092,66.74524,Feature,No gust recorded (only logged when a gust occurs)
+plane_age,float64,57912,17.2,16.35,46,0.0,57.0,Feature,Aircraft missing from planes table / unknown build year
+seats,float64,52606,15.62,14.79,48,2.0,450.0,Feature,Aircraft missing from planes table / unknown build year
+plane_type,str,52606,15.62,14.79,3,,,Feature,Aircraft missing from planes table / unknown build year
+engines,float64,52606,15.62,14.79,4,1.0,4.0,Feature,Aircraft missing from planes table / unknown build year
+pressure,float64,38788,11.52,10.98,454,983.8,1042.1,Feature,No weather record for this airport-hour
+arr_delay,float64,9430,2.8,0.0,577,-86.0,1272.0,Leakage/Target,"Cancelled/diverted (this is the target, so these rows are dropped)"
+air_time,float64,9430,2.8,0.0,509,20.0,695.0,Leakage/Target,Cancelled or diverted flight
+arr_time,float64,8713,2.59,0.0,1411,1.0,2400.0,Leakage/Target,Cancelled or diverted flight
+dep_time,float64,8255,2.45,0.0,1318,1.0,2400.0,Not used (id/redundant),Cancelled flight (no actual departure)
+dep_delay,float64,8255,2.45,0.0,527,-43.0,1301.0,Feature,Cancelled flight (no actual departure)
+tailnum,str,2512,0.75,0.0,4043,,,Leakage/Target,Tail number not recorded (mostly cancelled flights)
+wind_speed,float64,1634,0.49,0.48,34,0.0,42.57886,Feature,No weather record for this airport-hour
+humid,float64,1573,0.47,0.46,2442,12.74,100.0,Feature,No weather record for this airport-hour
+dewp,float64,1573,0.47,0.46,147,-9.94,78.08,Feature,No weather record for this airport-hour
+temp,float64,1573,0.47,0.46,168,10.94,100.04,Feature,No weather record for this airport-hour
+visib,float64,1556,0.46,0.45,20,0.0,10.0,Feature,No weather record for this airport-hour
+precip,float64,1556,0.46,0.45,55,0.0,1.21,Feature,No weather record for this airport-hour
+dest,str,0,0.0,0.0,105,,,Feature,-
+sched_arr_time,int64,0,0.0,0.0,1163,1,2359,Feature,-
+month,int64,0,0.0,0.0,12,1,12,Feature,-
+year,int64,0,0.0,0.0,1,2013,2013,Leakage/Target,-
+sched_dep_time,int64,0,0.0,0.0,1021,106,2359,Feature,-
+day,int64,0,0.0,0.0,31,1,31,Feature,-
+origin,str,0,0.0,0.0,3,,,Feature,-
+carrier,str,0,0.0,0.0,16,,,Feature,-
+flight,int64,0,0.0,0.0,3844,1,8500,Not used (id/redundant),-
+distance,int64,0,0.0,0.0,214,17,4983,Feature,-
+hour,int64,0,0.0,0.0,20,1,23,Feature,-
+minute,int64,0,0.0,0.0,60,0,59,Not used (id/redundant),-
+time_hour,str,0,0.0,0.0,6936,,,Leakage/Target,-

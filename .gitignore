@@ -1,0 +1,14 @@
+# virtual environments (never upload them)
+.venv/
+.venv-1/
+venv/
+env/
+# python / jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

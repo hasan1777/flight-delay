@@ -1,0 +1,12 @@
+﻿Experiment,Model,Strategy,F1 (mean±std),AUC,Precision,Recall
+E01,HistGradientBoosting,Baseline: keep NaN (native),0.7684 ± 0.0058,0.9212,0.8897,0.6762
+E01,HistGradientBoosting,(A) Median/Mode Imputation,0.7677 ± 0.0064,0.9209,0.8893,0.6753
+E01,HistGradientBoosting,(B) Median + Missing-indicator,0.7684 ± 0.0052,0.921,0.8904,0.6759
+E02,HistGradientBoosting,(A) Keep all values,0.7677 ± 0.0064,0.9209,0.8893,0.6753
+E02,HistGradientBoosting,(B) Winsorizing 1%-99%,0.7702 ± 0.0048,0.9215,0.8925,0.6774
+E02,LogisticRegression,(A) Keep all values,0.7594 ± 0.0060,0.9022,0.8783,0.6689
+E02,LogisticRegression,(B) Winsorizing 1%-99%,0.7597 ± 0.0066,0.9022,0.8789,0.6689
+Imbalance,HistGradientBoosting,No class_weight,0.7677 ± 0.0064,0.9209,0.8893,0.6753
+Imbalance,HistGradientBoosting,class_weight='balanced',0.7643 ± 0.0057,0.9213,0.7515,0.7777
+Imbalance,LogisticRegression,No class_weight,0.7594 ± 0.0060,0.9022,0.8783,0.6689
+Imbalance,LogisticRegression,class_weight='balanced',0.7480 ± 0.0059,0.9031,0.7318,0.7651
